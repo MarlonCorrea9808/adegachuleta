@@ -1,0 +1,72 @@
+:root {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: var(--price-color);
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background: var(--whatsapp);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: var(--whatsapp-hover);
+  transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 3px solid var(--accent);
+  }
+
+  .card {
+    min-width: 180px;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 20px;
+  }
+
+  .main h1 {
+    font-size: 2.2rem;
+  }
+
+  .menu h2 {
+    font-size: 1.7rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+  }
+
+  .menu-item img {
+    height: 150px;
+  }
+}
